@@ -1,0 +1,2 @@
+python-telegram-bot==20.7
+numexpr==2.8.8
